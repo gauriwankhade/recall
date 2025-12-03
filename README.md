@@ -20,7 +20,7 @@ It finds the command. You run it.
 
 ```bash
 # Clone and install
-git clone https://github.com/yourusername/recall.git
+git clone https://github.com/gauriwankhade/recall.git
 cd recall
 pip install -e .
 ```
@@ -28,14 +28,14 @@ pip install -e .
 Or install directly without cloning:
 
 ```bash
-pip install git+https://github.com/yourusername/recall.git
+pip install git+https://github.com/gauriwankhade/recall.git
 ```
 
 ### Method 2: Use the Install Script
 
 ```bash
 # Download and run the install script
-curl -sSL https://raw.githubusercontent.com/yourusername/recall/main/install.sh | bash
+curl -sSL https://raw.githubusercontent.com/gauriwankhade/recall/main/install.sh | bash
 ```
 
 ### Method 3: Direct Python Usage
@@ -43,7 +43,7 @@ curl -sSL https://raw.githubusercontent.com/yourusername/recall/main/install.sh 
 If you just want to try it without installing:
 
 ```bash
-git clone https://github.com/yourusername/recall.git
+git clone https://github.com/gauriwankhade/recall.git
 cd recall
 pip install -r requirements.txt
 python recall.py "your query here"
